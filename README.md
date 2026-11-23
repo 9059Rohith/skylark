@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD013 MD033 MD041 MD060 -->
 
-> **Deployment check — 23 November 2026:** the [application](https://skylark-signal-lac.vercel.app) and [API health endpoint](https://skylark-signal-api.vercel.app/health) return HTTP 402 `DEPLOYMENT_DISABLED`. Local verification passed 204 backend tests, 39 frontend tests, lint, typecheck and production build. The deployment links below are historical until hosting is restored. The Render blueprint now includes both backend and frontend with explicit free plans; provider credentials and hosted acceptance are pending.
+> **Deployment verified — 23 November 2026:** [Open Skylark Signal](https://ajeya95-llmfleet-sre.hf.space) · [Live readiness](https://ajeya95-llmfleet-sre.hf.space/api/health). The hosted frontend and API return HTTP 200. Two real questions against the Deals and Work Orders boards completed with full source retrieval and no error events. Local verification passed 204 backend tests and 39 frontend tests, plus lint, typecheck and production build. The free Hugging Face CPU host may sleep when idle; uninterrupted uptime is not guaranteed. The previous Vercel deployments remain disabled.
 
 <div align="center">
 
@@ -11,7 +11,7 @@
 <p>
   <a href="https://github.com/9059Rohith/skylark/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/9059Rohith/skylark/ci.yml?branch=main&label=build&logo=github" alt="Build status"></a>
   <a href="https://github.com/9059Rohith/skylark"><img src="https://img.shields.io/badge/repository-public-2EA44F?logo=github&logoColor=white" alt="Public repository"></a>
-  <a href="https://skylark-signal-lac.vercel.app"><img src="https://img.shields.io/badge/production-live-C7F450?logo=vercel&logoColor=black" alt="Production deployment live"></a>
+  <a href="https://ajeya95-llmfleet-sre.hf.space"><img src="https://img.shields.io/badge/production-live-C7F450?logo=huggingface&logoColor=black" alt="Production deployment live"></a>
   <img src="https://img.shields.io/badge/tests-243%20passing-2EA44F?logo=pytest&logoColor=white" alt="243 automated tests passing">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
   <a href="https://github.com/9059Rohith/skylark/stargazers"><img src="https://img.shields.io/github/stars/9059Rohith/skylark?style=flat&logo=github" alt="GitHub stars"></a>
@@ -62,7 +62,7 @@ Skylark Signal is engineered for the qualities that distinguish an exceptional t
 
 | Evaluation criterion | Verifiable evidence |
 |---|---|
-| Hosted prototype | [Public production application](https://skylark-signal-lac.vercel.app) and [ready backend health check](https://skylark-signal-api.vercel.app/health) |
+| Hosted prototype | [Public production application](https://ajeya95-llmfleet-sre.hf.space) and [ready backend health check](https://ajeya95-llmfleet-sre.hf.space/api/health) |
 | Live monday.com integration | Read-only, cursor-paginated GraphQL in [the monday client](backend/app/monday/client.py); no workbook rows or CSV fixtures exist in the runtime path |
 | Messy-data resilience | Traceable date, amount, text, stage, sector, missing-value, and duplicate-like handling in [cleaning](backend/app/cleaning), exercised by synthetic edge-case tests |
 | Founder-level query understanding | Inspectable LangGraph stages for intent, planning, concurrent retrieval, normalization, analysis, clarification, synthesis, and formatting |
@@ -74,7 +74,7 @@ Skylark Signal is engineered for the qualities that distinguish an exceptional t
 | Reproducible quality gates | 204 backend tests + 39 frontend tests, Ruff, ESLint, TypeScript, production build, Docker Compose validation, zero high-severity production dependency findings, and CI |
 | Assignment traceability | [Decision Log](DECISION_LOG.md), [release checklist](docs/verification/RELEASE_CHECKLIST.md), [machine-readable requirement evidence](docs/verification/requirements.json), setup guides, deployment configs, and a narrated demo |
 
-**Evaluator quick path:** open the [live application](https://skylark-signal-lac.vercel.app), ask “Which won deals do not yet have a corresponding work order?”, inspect both queried boards and the row-accounting caveat, then request “Draft a leadership update.” This demonstrates live retrieval, cross-board reasoning, quality transparency, conversational continuity, and the human-in-the-loop leadership workflow in two turns.
+**Evaluator quick path:** open the [live application](https://ajeya95-llmfleet-sre.hf.space), ask “Which won deals do not yet have a corresponding work order?”, inspect both queried boards and the row-accounting caveat, then request “Draft a leadership update.” This demonstrates live retrieval, cross-board reasoning, quality transparency, conversational continuity, and the human-in-the-loop leadership workflow in two turns.
 
 ## Demo / Screenshots
 
@@ -91,7 +91,7 @@ Skylark Signal is engineered for the qualities that distinguish an exceptional t
 
 <br>
 
-<a href="https://skylark-signal-lac.vercel.app"><img src="https://img.shields.io/badge/Try%20it%20live-Skylark%20Signal-C7F450?style=for-the-badge&logo=vercel&logoColor=black" alt="Try Skylark Signal live"></a>
+<a href="https://ajeya95-llmfleet-sre.hf.space"><img src="https://img.shields.io/badge/Try%20it%20live-Skylark%20Signal-C7F450?style=for-the-badge&logo=huggingface&logoColor=black" alt="Try Skylark Signal live"></a>
 
 </div>
 
@@ -333,9 +333,9 @@ Current hosted services use Vercel for zero-setup evaluation. The canonical Dock
 
 Current hosted services:
 
-- Frontend: [https://skylark-signal-lac.vercel.app](https://skylark-signal-lac.vercel.app)
-- Backend: [https://skylark-signal-api.vercel.app](https://skylark-signal-api.vercel.app)
-- Health: [https://skylark-signal-api.vercel.app/health](https://skylark-signal-api.vercel.app/health)
+- Frontend: [https://ajeya95-llmfleet-sre.hf.space](https://ajeya95-llmfleet-sre.hf.space)
+- Chat endpoint (POST): [https://ajeya95-llmfleet-sre.hf.space/api/chat](https://ajeya95-llmfleet-sre.hf.space/api/chat)
+- Health: [https://ajeya95-llmfleet-sre.hf.space/api/health](https://ajeya95-llmfleet-sre.hf.space/api/health)
 
 ## Usage
 
