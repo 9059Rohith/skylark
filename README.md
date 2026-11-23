@@ -2,6 +2,8 @@
 
 > **Deployment verified — 23 November 2026:** [Open Skylark Signal](https://ajeya95-llmfleet-sre.hf.space) · [Live readiness](https://ajeya95-llmfleet-sre.hf.space/api/health). The hosted frontend and API return HTTP 200. Two real questions against the Deals and Work Orders boards completed with full source retrieval and no error events. Local verification passed 204 backend tests and 39 frontend tests, plus lint, typecheck and production build. The free Hugging Face CPU host may sleep when idle; uninterrupted uptime is not guaranteed. The previous Vercel deployments remain disabled.
 
+> **Free hosting layout:** this CPU slot also serves the isolated [LIFE-OS demo](https://ajeya95-llmfleet-sre.hf.space/lifeos/), with a separate Python environment. The [active container source](https://huggingface.co/spaces/Ajeya95/llmfleet-sre/tree/main) records the shared proxy and both captured releases. This keeps all four portfolio apps within three active free CPU slots.
+
 <div align="center">
 
 <h1 id="skylark-signal">Skylark Signal</h1>
