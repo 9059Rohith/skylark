@@ -1,5 +1,7 @@
 <!-- markdownlint-disable MD013 MD033 MD041 MD060 -->
 
+> **Deployment check — 23 November 2026:** the [application](https://skylark-signal-lac.vercel.app) and [API health endpoint](https://skylark-signal-api.vercel.app/health) return HTTP 402 `DEPLOYMENT_DISABLED`. Local verification passed 204 backend tests, 39 frontend tests, lint, typecheck and production build. The deployment links below are historical until hosting is restored. The Render blueprint now includes both backend and frontend with explicit free plans; provider credentials and hosted acceptance are pending.
+
 <div align="center">
 
 <h1 id="skylark-signal">Skylark Signal</h1>

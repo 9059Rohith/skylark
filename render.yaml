@@ -2,6 +2,7 @@ services:
   - type: web
     name: skylark-signal-api
     runtime: docker
+    plan: free
     dockerfilePath: ./backend/Dockerfile
     dockerContext: .
     healthCheckPath: /health
@@ -23,4 +24,20 @@ services:
       - key: OPENAI_API_KEY
         sync: false
       - key: CORS_ALLOW_ORIGINS
+        sync: false
+
+  - type: web
+    name: skylark-signal-web
+    runtime: docker
+    plan: free
+    dockerfilePath: ./frontend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    autoDeployTrigger: off
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      - key: BACKEND_URL
         sync: false
